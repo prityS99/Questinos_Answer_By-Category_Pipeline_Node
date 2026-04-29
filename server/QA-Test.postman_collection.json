@@ -1,0 +1,358 @@
+{
+  "info": {
+    "_postman_id": "e93527bc-c4b8-4aa3-8fcc-cad3dd2f412a",
+    "name": "QA-Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51335467",
+    "_collection_link": "https://go.postman.co/collection/51335467-e93527bc-c4b8-4aa3-8fcc-cad3dd2f412a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "signup",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YTM2MGZlNGYxYTI4OTk4YjhkZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NzI3MDg3OCwiZXhwIjoxNzc3MjcxNzc4fQ.ocVKTqmoOR-Fi3fgGtCy0b3zUmMtkMlrL3Zrtw1sM98",
+            "type": "text"
+          },
+          {
+            "key": "x-secret-key",
+            "value": "hellothere",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Prity S",
+              "type": "text",
+              "uuid": "d54b184e-59d1-4854-b799-20918abb73c8"
+            },
+            {
+              "key": "email",
+              "value": "user1@yopmail.com",
+              "type": "text",
+              "uuid": "872e8c9e-ba57-44ab-8e9d-a63a66ba6d99"
+            },
+            {
+              "key": "password",
+              "value": "Prity#123",
+              "type": "text",
+              "uuid": "9100a6da-31c8-4145-93c6-cffb6a31bc88"
+            },
+            {
+              "key": "profileImage",
+              "type": "file",
+              "uuid": "1ebf543d-0aea-4143-825e-dc4238f91846",
+              "src": "/C:/Users/Asus/Downloads/gg.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3006/signup",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "signup"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Verify",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YTM2MGZlNGYxYTI4OTk4YjhkZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NzI3MDg3OCwiZXhwIjoxNzc3MjcxNzc4fQ.ocVKTqmoOR-Fi3fgGtCy0b3zUmMtkMlrL3Zrtw1sM98",
+            "type": "text"
+          },
+          {
+            "key": "x-secret-key",
+            "value": "hellothere",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Prity S",
+              "type": "text",
+              "uuid": "d54b184e-59d1-4854-b799-20918abb73c8"
+            },
+            {
+              "key": "email",
+              "value": "user1@yopmail.com",
+              "type": "text",
+              "uuid": "872e8c9e-ba57-44ab-8e9d-a63a66ba6d99"
+            },
+            {
+              "key": "password",
+              "value": "Prity#123",
+              "type": "text",
+              "uuid": "9100a6da-31c8-4145-93c6-cffb6a31bc88"
+            },
+            {
+              "key": "profileImage",
+              "type": "file",
+              "uuid": "1ebf543d-0aea-4143-825e-dc4238f91846",
+              "src": "/C:/Users/Asus/Downloads/gg.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3006/verify/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWYyNGVkYmQxODU1ZmE5YmIyNjI1ZWUiLCJpYXQiOjE3Nzc0ODc1ODAsImV4cCI6MTc3NzU3Mzk4MH0.TpR5Mq0hVbS4Afz0MHCjMu2MWe-2t7VYCKxUX28JBho",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "verify",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWYyNGVkYmQxODU1ZmE5YmIyNjI1ZWUiLCJpYXQiOjE3Nzc0ODc1ODAsImV4cCI6MTc3NzU3Mzk4MH0.TpR5Mq0hVbS4Afz0MHCjMu2MWe-2t7VYCKxUX28JBho"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YTM2MGZlNGYxYTI4OTk4YjhkZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NzI3MDg3OCwiZXhwIjoxNzc3MjcxNzc4fQ.ocVKTqmoOR-Fi3fgGtCy0b3zUmMtkMlrL3Zrtw1sM98",
+            "type": "text"
+          },
+          {
+            "key": "x-secret-key",
+            "value": "hellothere",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"user1@yopmail.com\",\r\n    \"password\": \"Prity#123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3006/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addcategory",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZjI0ZWRiZDE4NTVmYTliYjI2MjVlZSIsImlhdCI6MTc3NzQ4Nzk3MiwiZXhwIjoxNzc3NTc0MzcyfQ.p0_L3RdZDjJ7zlbseRHc68bGb1-eAKpavBnu-SSG93U",
+            "type": "text"
+          },
+          {
+            "key": "",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Computer Applications\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3006/addcategory",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "addcategory"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addquestion",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZjI0ZWRiZDE4NTVmYTliYjI2MjVlZSIsImlhdCI6MTc3NzQ4ODc5NiwiZXhwIjoxNzc3NTc1MTk2fQ.9yQ_7HMhp6auh0x3B_fgs6jpnh7sx23-S2bmPZ4hfJ0",
+            "type": "text"
+          },
+          {
+            "key": "",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"The story ‘The Last Lesson’ highlights which human tendency?\",\r\n  \"options\": [\"Malechauvism\", \"Procastination\", \"None\", \"Courage\"],\r\n  \"correctAnswer\": \"Procastination\",\r\n  \"categories\": [\"69f250bc474254fc8e7c5919\"] \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3006/addques",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "addques"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get - questions - by - cat",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YTM2MGZlNGYxYTI4OTk4YjhkZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NzI3MDg3OCwiZXhwIjoxNzc3MjcxNzc4fQ.ocVKTqmoOR-Fi3fgGtCy0b3zUmMtkMlrL3Zrtw1sM98",
+            "type": "text"
+          },
+          {
+            "key": "x-secret-key",
+            "value": "hellothere",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"user1@yopmail.com\",\r\n    \"password\": \"Prity#123\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3006/getques/69f250bc474254fc8e7c5919",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "getques",
+            "69f250bc474254fc8e7c5919"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
